@@ -1,0 +1,134 @@
+StreamRPG – LICENČNÍ PODMÍNKY (vlastní licence)
+Copyright © 2026 AlbinIRL. Všechna práva vyhrazena.
+
+English translation below. In case of any discrepancy, the Czech version prevails.
+
+1. AUTOR A PŘEDMĚT LICENCE
+Software StreamRPG (program, zdrojový kód, panel, stránka pro diváky, overlaye, texty, návody, vlastní
+grafika, zvuky a další součásti, dále jen „Software“) je autorským dílem autora vystupujícího
+pod pseudonymem AlbinIRL (také MrHobby24) (dále jen „Autor“). Autorovi náležejí veškerá autorská a majetková
+práva k Softwaru. Software je chráněn zákonem č. 121/2000 Sb., autorský zákon, a mezinárodními smlouvami.
+
+2. CO SMÍTE (UDĚLENÍ LICENCE)
+Autor Vám uděluje bezplatnou, nevýhradní, nepřevoditelnou a odvolatelnou licenci:
+  a) stáhnout Software z oficiálních zdrojů (GitHub https://github.com/MrHobby24/StreamRPG, Microsoft Store),
+  b) nainstalovat a používat Software na svých zařízeních,
+  c) používat Software při svém vysílání (streamování), a to i na kanálech, které vydělávají peníze
+     (předplatné, dary, reklama, sponzoring),
+  d) zobrazovat výstupy Softwaru (overlaye, chat, stránku pro diváky) svým divákům,
+  e) upravovat nastavení, texty v panelu a vlastní grafiku, kterou do Softwaru sami nahrajete.
+
+3. CO NESMÍTE
+Bez předchozího písemného souhlasu Autora nesmíte:
+  a) Software nebo jeho části prodávat, pronajímat, půjčovat, sublicencovat ani jinak zpeněžit
+     (např. nabízet jej za úplatu nebo jako součást placené služby),
+  b) šířit Software nebo jeho kopie jinde než odkazem na oficiální zdroje uvedené v čl. 2 písm. a),
+  c) upravovat zdrojový kód a šířit nebo zveřejňovat upravené verze či odvozená díla,
+  d) používat zdrojový kód, grafiku, texty nebo jiné části Softwaru ve vlastních či cizích produktech,
+  e) vydávat Software nebo jeho části za své, odstraňovat či měnit údaje o autorovi, copyright a tuto licenci,
+  f) obcházet nebo vypínat technická opatření Softwaru za účelem porušení této licence,
+  g) používat Software k činnosti, která je v rozporu s právními předpisy nebo s podmínkami platforem
+     Kick, Twitch, Discord a dalších služeb, ke kterým se Software připojuje.
+Úpravy zdrojového kódu pro vlastní, výhradně soukromou potřebu (bez dalšího šíření) jsou dovoleny
+na vlastní nebezpečí; Autor k takto upraveným verzím neposkytuje podporu.
+
+4. SOUČÁSTI TŘETÍCH STRAN
+Software obsahuje nebo za běhu stahuje součásti jiných autorů (např. Node.js, Electron, knihovnu ws,
+grafiku Dungeon Crawl Stone Soup, ikony game-icons.net, písma pod licencí SIL OFL). Tyto součásti se řídí
+svými vlastními licencemi uvedenými v souboru THIRD-PARTY-NOTICES.md a tato licence je nijak neomezuje.
+
+5. AKTUALIZACE A DATA
+Software může sám vyhledávat a instalovat aktualizace z oficiálních zdrojů. Nakládání s údaji popisují
+Zásady ochrany osobních údajů (PRIVACY.md, https://github.com/MrHobby24/StreamRPG/blob/main/PRIVACY.md).
+
+6. ŽÁDNÁ ZÁRUKA
+Software je poskytován zdarma „tak, jak je“, bez jakýchkoli záruk, výslovných či předpokládaných, zejména
+bez záruky funkčnosti, nepřetržitého chodu, bezchybnosti či vhodnosti pro určitý účel. Používání Softwaru
+je na Vaše vlastní riziko. Software se připojuje ke službám třetích stran, jejichž změny mohou jeho
+funkčnost omezit; Autor za ně neodpovídá.
+
+7. OMEZENÍ ODPOVĚDNOSTI
+V rozsahu, který připouštějí právní předpisy, Autor neodpovídá za žádnou škodu ani újmu vzniklou
+v souvislosti s používáním nebo nemožností používat Software (např. ztráta dat, ušlý zisk, výpadek vysílání,
+zablokování účtu na platformě). Tím není dotčena odpovědnost, kterou nelze ze zákona vyloučit.
+
+8. UKONČENÍ LICENCE
+Při porušení této licence licence automaticky zaniká a jste povinni Software přestat používat a smazat
+všechny jeho kopie. Autor může licenci odvolat nebo tyto podmínky změnit; nové podmínky platí pro verze
+vydané po změně.
+
+9. ROZHODNÉ PRÁVO
+Tato licence se řídí právním řádem České republiky. Spory budou řešeny příslušnými soudy České republiky.
+
+10. KONTAKT
+Žádosti o souhlas, hlášení porušení licence a dotazy: https://github.com/MrHobby24/StreamRPG
+(nebo tlačítko „🐞 Nahlásit chybu“ v aplikaci).
+
+Instalací nebo používáním Softwaru souhlasíte s těmito podmínkami.
+
+====================================================================================================
+
+StreamRPG – LICENSE TERMS (custom license) – English translation
+Copyright © 2026 AlbinIRL. All rights reserved.
+
+1. AUTHOR AND SUBJECT
+The StreamRPG software (program, source code, panel, viewer page, overlays, texts, guides, original
+graphics, sounds and other parts, the "Software") is a copyrighted work of the author known
+under the pseudonym AlbinIRL (also MrHobby24) (the "Author"). All copyright and economic rights belong to the Author.
+
+2. WHAT YOU MAY DO (GRANT)
+The Author grants you a free, non-exclusive, non-transferable, revocable license to:
+  a) download the Software from the official sources (GitHub https://github.com/MrHobby24/StreamRPG, Microsoft Store),
+  b) install and use the Software on your devices,
+  c) use the Software in your live streams, including monetized channels (subscriptions, donations, ads, sponsorships),
+  d) show the Software's output (overlays, chat, viewer page) to your viewers,
+  e) change the settings, panel texts and your own graphics that you upload into the Software.
+
+3. WHAT YOU MAY NOT DO
+Without the Author's prior written consent you may not:
+  a) sell, rent, lend, sublicense or otherwise monetize the Software or its parts (e.g. offer it for a fee
+     or as part of a paid service),
+  b) distribute the Software or copies of it other than by linking to the official sources in 2 a),
+  c) modify the source code and distribute or publish modified versions or derivative works,
+  d) use the source code, graphics, texts or other parts of the Software in your own or third-party products,
+  e) present the Software or its parts as your own, or remove or alter author, copyright or license notices,
+  f) circumvent or disable technical measures of the Software in order to breach this license,
+  g) use the Software for activities that break the law or the terms of Kick, Twitch, Discord or other
+     services the Software connects to.
+Modifying the source code for your own strictly private use (without further distribution) is allowed at
+your own risk; the Author provides no support for such modified versions.
+
+4. THIRD-PARTY COMPONENTS
+The Software contains or downloads at runtime components by other authors (e.g. Node.js, Electron, the ws
+library, Dungeon Crawl Stone Soup graphics, game-icons.net icons, SIL OFL fonts). They are governed by their
+own licenses listed in THIRD-PARTY-NOTICES.md, which this license does not restrict.
+
+5. UPDATES AND DATA
+The Software may check for and install updates from the official sources. Data handling is described in
+the Privacy Policy (PRIVACY.md, https://github.com/MrHobby24/StreamRPG/blob/main/PRIVACY.md).
+
+6. NO WARRANTY
+The Software is provided free of charge "as is", without any warranty of any kind, express or implied,
+including fitness for a particular purpose, uninterrupted or error-free operation. You use it at your own
+risk. The Software connects to third-party services whose changes may limit its functionality; the Author
+is not responsible for them.
+
+7. LIMITATION OF LIABILITY
+To the extent permitted by law, the Author is not liable for any damage arising from the use of or
+inability to use the Software (e.g. data loss, lost profit, stream outage, platform account suspension).
+Liability that cannot be excluded by law is not affected.
+
+8. TERMINATION
+If you breach this license, it terminates automatically and you must stop using the Software and delete
+all copies. The Author may revoke the license or change these terms; new terms apply to versions released
+after the change.
+
+9. GOVERNING LAW
+This license is governed by the laws of the Czech Republic. Disputes will be settled by the competent
+courts of the Czech Republic.
+
+10. CONTACT
+Permission requests, license violations and questions: https://github.com/MrHobby24/StreamRPG
+(or the "🐞 Report a bug" button in the app).
+
+By installing or using the Software you agree to these terms.

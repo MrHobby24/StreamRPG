@@ -1,0 +1,25 @@
+# Součásti třetích stran / Third-party components
+
+StreamRPG © 2026 AlbinIRL obsahuje nebo za běhu používá tyto součásti jiných autorů.
+Řídí se svými vlastními licencemi (licence StreamRPG v souboru `LICENSE` je neomezuje).
+
+StreamRPG © 2026 AlbinIRL contains or uses at runtime the following third-party
+components. They are governed by their own licenses (the StreamRPG `LICENSE` does not restrict them).
+
+| Součást / Component | Použití / Use | Licence / License |
+| --- | --- | --- |
+| [Node.js](https://nodejs.org) | běh bota (stáhne se při prvním spuštění / v Store verzi přibaleno) | MIT + licence závislostí ([LICENSE](https://github.com/nodejs/node/blob/main/LICENSE)) |
+| [Electron](https://www.electronjs.org) | okno aplikace panelu | MIT ([LICENSE](https://github.com/electron/electron/blob/main/LICENSE)) |
+| [ws](https://github.com/websockets/ws) | spojení s Kickem, Twitchem a Discordem | MIT (`node_modules/ws/LICENSE`) |
+| [Dungeon Crawl Stone Soup tiles](https://github.com/crawl/tiles) | grafika hrdinů a předmětů | CC0 1.0 (volné dílo / public domain) |
+| [game-icons.net](https://game-icons.net) (autoři Lorc, Delapouite a další) | drobné ikony | CC BY 3.0 |
+| Písma Alegreya Sans, Grenze Gotisch, Orbitron, Poppins, Press Start 2P, Rajdhani, VT323 | písma panelu, webu a overlayů | SIL Open Font License 1.1 (`public/web/fonts/OFL-*.txt`) |
+| [cloudflared](https://github.com/cloudflare/cloudflared) | veřejný odkaz na stránku pro diváky (stáhne se, když ho zapneš) | Apache 2.0 |
+| [hls.js](https://github.com/video-dev/hls.js) | přehrávání některých klipů v overlayi (načte se z CDN) | Apache 2.0 |
+
+Služby, ke kterým se bot připojuje (Kick, Twitch, Discord, Spotify, Cloudflare, FormSubmit, Google, Anthropic a další),
+se řídí vlastními podmínkami těchto služeb. Názvy a loga Kick, Twitch, Discord a dalších patří jejich vlastníkům;
+StreamRPG s nimi není nijak spojen ani jimi podporován.
+
+Services the bot connects to are governed by their own terms. Kick, Twitch, Discord and other names and logos belong
+to their owners; StreamRPG is not affiliated with or endorsed by them.

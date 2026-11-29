@@ -1,0 +1,86 @@
+# StreamRPG – Zásady ochrany osobních údajů / Privacy Policy
+
+## Česky
+
+**StreamRPG** je aplikace, kterou si streamer spouští na svém počítači. Autoři (MrHobby24, AlbinIRL) neprovozují žádný server, který by sbíral nebo ukládal tvoje data.
+
+**Co aplikace ukládá (jen na tvém počítači, ve složce `%APPDATA%\MultiRPG`):**
+- nastavení bota a přihlášení k účtům Kick, Twitch a případně Spotify (přístupové tokeny),
+- herní data diváků (body, hrdinové, předměty) – jméno a ID účtu diváka na Kicku/Twitchi,
+- archiv chatu (`logs\chat`) – zprávy z chatu tvého kanálu s časem a jménem pisatele,
+- seznam banů ve tvém chatu (`bany-<kanál>.json`, jméno a ID diváka, čas) pro hlídač obcházení banu – uchovává se 90 dní,
+- statistiky streamů (`statistiky-streamu.json`: počet diváků, počet zpráv, jména nejaktivnějších chatterů, události streamu) a citáty z chatu (`citaty-<kanál>.json`),
+- přihlášení diváků e-mailem a heslem (`web-ucty.json`): e-mail, otisk hesla (scrypt se solí – heslo samotné se neukládá) a ke kterému hráči z chatu patří; e-mail se nikam neposílá,
+- moderátoři s odkazem (`moderatori.json`): jméno moda, jeho tajný klíč a kdy panel naposledy otevřel,
+- Mod panel (`modpanel.json`): posledních 200 událostí (follow, sub, donate, první zpráva…), mod akcí (ban, umlčení, smazaná zpráva – jméno diváka, moderátora a text) a žádostí o odměny,
+- záznam činnosti aplikace (`logs`).
+
+Ve verzi z Microsoft Store je stejná složka uvnitř složky aplikace: `%LOCALAPPDATA%\Packages\<balíček StreamRPG>\LocalCache\Roaming\MultiRPG` (Windows ji při odinstalaci smaže).
+
+Tato data neopouštějí tvůj počítač, pokud je sám nepošleš dál. Smazat je můžeš kdykoli smazáním složky `%APPDATA%\MultiRPG`.
+
+**S kým aplikace komunikuje (jen když tu funkci používáš):**
+- Kick a Twitch – čtení a psaní do chatu, alerty, klipy, datum založení účtu diváka, který píše poprvé (hlídač obcházení banu) (podle jejich vlastních zásad),
+- Spotify, Deezer, Apple – informace o právě hrající skladbě a obaly alb,
+- BetterTTV, FrankerFaceZ, 7TV – emoty v chatu,
+- Cloudflare – veřejný odkaz na stránku pro diváky (když ji zapneš),
+- zkracovače odkazů (is.gd, v.gd, da.gd, TinyURL, clck.ru) – krátký odkaz na stránku pro diváky,
+- Anthropic – odpovědi AI v chatu (jen když funkci AI zapneš a zadáš vlastní klíč),
+- Kick a Twitch – přihlášení diváka na stránku hry jedním klikem: bot si od Kicku/Twitche vezme jen jméno a ID účtu (Kick: oprávnění user:read, Twitch: žádná oprávnění), přístupový token hned zahodí; návrat vede přes GitHub Pages autora a kód přihlášení vymění za token služba autora na Cloudflare (`api.streamersrpg.com/login/token`, nic neukládá – tajné klíče aplikací drží jen ona). Když streamer zadá vlastní Kick aplikaci, jde výměna přímo z bota. Klíč přihlášení si prohlížeč diváka uloží i na stránce GitHub Pages autora (localStorage), aby byl na nové adrese stránky rovnou přihlášený,
+- služba autora na Cloudflare (`api.streamersrpg.com`) – jen když je přihlášený účet streamera a stálá adresa zapnutá: bot jí pošle přístupový token účtu streamera a port stránky; služba si u Kicku/Twitche ověří jen název kanálu a ID účtu (token neukládá) a vrátí token tunelu pro adresu `<kanál>.streamersrpg.com` (uloží se do `domena.json`),
+- Open-Meteo – počasí pro `!dotaz` (bot pošle jen název místa nebo jeho souřadnice, nic o divákovi); česká a slovenská města se obnovují každých 15 minut a velká města světa každou hodinu, když bot běží,
+- ČNB a ECB (Frankfurter) – kurzovní lístek pro `!kurz` (jen stažení při spuštění bota, uloží se do `kurzy.json`),
+- GitHub – kontrola nové verze (jen verze stažená mimo Microsoft Store) a stažení seznamu zablokovaných kanálů (`blokace.json`),
+- Google (překladač) – jen když máš zapnuté čtení zpráv (TTS) s hlasem Google: text zprávy z alertu (bez odkazů) se pošle Googlu, který vrátí zvuk; s hlasy Windows se nic neodesílá,
+- PayPal – jen když zapneš donate: divák platí přímo u PayPalu (bot ani autoři nevidí údaje jeho karty ani účtu); bot si uloží jméno, zprávu, částku a číslo platby (`donate-historie.json`),
+- „Donate creator“ – veřejné PayPal Client ID autora je přímo v botovi. Platba autorovi proběhne přímo mezi prohlížečem diváka a PayPalem – bot ani streamer o ní nic nevědí,
+- tabulka autorů (Google) – jen když je zapnutý donate: kvůli trvalému odkazu na donate stránku bot každých 20 minut pošle náhodný kód odkazu a aktuální adresu své stránky pro diváky (Cloudflare),
+- FormSubmit – odeslání hlášení chyby autorům (jen když ho sám odešleš; když to hned nejde, hlášení se uloží v `hlaseni-k-odeslani.json` a odešle se později),
+- OBS na tvém počítači (OBS WebSocket) – přepínání scén a spuštění/vypnutí streamu z chatu (jen když to zapneš).
+
+Stránka pro diváky ukládá do prohlížeče diváka jen přihlášení ke hře (cookie).
+
+Statistika používání: jednou denně se autorům (do jejich Google tabulky) pošle náhodné ID instalace, název tvého kanálu na Kicku/Twitchi, verze bota a počet aktivních diváků (jen číslo). Žádné zprávy ani jména diváků. Vypneš ji v panelu (Přehled → 📊). Aplikace nesbírá reklamní údaje. Dotazy: přes GitHub https://github.com/MrHobby24/StreamRPG
+
+## English
+
+**StreamRPG** is an application the streamer runs on their own computer. The authors (MrHobby24, AlbinIRL) do not run any server that collects or stores your data.
+
+**What the app stores (only on your computer, in `%APPDATA%\MultiRPG`):**
+- bot settings and logins to Kick, Twitch and optionally Spotify (access tokens),
+- viewers' game data (points, heroes, items) – the viewer's Kick/Twitch username and ID,
+- chat archive (`logs\chat`) – messages from your channel's chat with time and author name,
+- the list of bans in your chat (`bany-<channel>.json`, viewer name and ID, time) for the ban-evasion guard – kept for 90 days,
+- stream statistics (`statistiky-streamu.json`: viewer counts, message counts, names of the most active chatters, stream events) and chat quotes (`citaty-<channel>.json`),
+- viewer e-mail + password login (`web-ucty.json`): the e-mail, a password hash (salted scrypt – the password itself is never stored) and which chat player it belongs to; the e-mail is never sent anywhere,
+- moderators with a link (`moderatori.json`): the moderator's name, their secret key and when they last opened the panel,
+- the Mod panel (`modpanel.json`): the last 200 events (follow, sub, donation, first message…), mod actions (ban, timeout, deleted message – viewer and moderator name and the text) and reward requests,
+- the app's activity log (`logs`).
+
+In the Microsoft Store version the same folder is inside the app's package folder: `%LOCALAPPDATA%\Packages\<StreamRPG package>\LocalCache\Roaming\MultiRPG` (Windows deletes it on uninstall).
+
+This data never leaves your computer unless you share it yourself. You can delete it at any time by deleting the `%APPDATA%\MultiRPG` folder.
+
+**Services the app talks to (only when you use the feature):**
+- Kick and Twitch – reading and writing chat, alerts, clips, the account creation date of first-time chatters (ban-evasion guard) (under their own policies),
+- Spotify, Deezer, Apple – now-playing information and album covers,
+- BetterTTV, FrankerFaceZ, 7TV – chat emotes,
+- Cloudflare – public link to the viewer page (when enabled),
+- link shorteners (is.gd, v.gd, da.gd, TinyURL, clck.ru) – short link to the viewer page,
+- Anthropic – AI replies in chat (only when you enable AI and enter your own key),
+- Kick and Twitch – one-click viewer login to the game page: the bot only takes the account name and ID from Kick/Twitch (Kick: user:read scope, Twitch: no scopes) and discards the access token right away; the return goes through the author's GitHub Pages and the login code is exchanged for a token by the author's Cloudflare service (`api.streamersrpg.com/login/token`, stores nothing – only it holds the apps' secret keys). If the streamer sets their own Kick app, the exchange goes directly from the bot. The viewer's browser also stores the login key on the author's GitHub Pages (localStorage) so they are logged in on the page's new address,
+- the author's service on Cloudflare (`api.streamersrpg.com`) – only when the streamer account is logged in and the permanent address is on: the bot sends it the streamer account's access token and the page port; the service only checks the channel name and account ID with Kick/Twitch (it doesn't store the token) and returns a tunnel token for `<channel>.streamersrpg.com` (saved to `domena.json`),
+- Open-Meteo – weather for `!dotaz` (the bot sends only the place name or its coordinates, nothing about the viewer); Czech and Slovak cities are refreshed every 15 minutes and major world cities every hour while the bot runs,
+- ČNB and ECB (Frankfurter) – exchange rates for `!kurz` (only downloaded when the bot starts, saved to `kurzy.json`),
+- GitHub – checking for a new version (only the version downloaded outside the Microsoft Store) and downloading the list of blocked channels (`blokace.json`),
+- Google (Translate) – only when message reading (TTS) with the Google voice is on: the alert message text (without links) is sent to Google, which returns the audio; Windows voices send nothing,
+- PayPal – only when donations are on: the viewer pays directly at PayPal (neither the bot nor the authors see their card or account details); the bot stores the name, message, amount and payment ID (`donate-historie.json`),
+- “Donate creator” – the creator's public PayPal Client ID is built into the bot. A payment to the creator goes directly between the viewer's browser and PayPal – neither the bot nor the streamer learns about it,
+- the authors' Google Sheet – only when donations are on: for the permanent donate link the bot sends a random link code and the current address of its viewer page (Cloudflare) every 20 minutes,
+- FormSubmit – sending a bug report to the authors (only when you send one; if it can't be sent right away, it is kept in `hlaseni-k-odeslani.json` and sent later),
+- OBS on your computer (OBS WebSocket) – switching scenes and starting/stopping the stream from chat (only when enabled).
+
+The viewer page stores only the viewer's game login (a cookie) in their browser.
+
+Usage statistics: once a day the app sends the authors (to their Google Sheet) a random install ID, your Kick/Twitch channel name, the bot version and the number of active viewers (a number only). No messages or viewer names. You can turn it off in the panel (Overview → 📊). The app collects no advertising data. Contact: via GitHub https://github.com/MrHobby24/StreamRPG
+
